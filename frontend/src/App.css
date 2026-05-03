@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Add button */
+.add-btn {
+  background: #4caf50;
+  color: white;
+}
+
+/* Filter buttons */
+.filter-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filter-group button {
+  background: #ddd;
+}
+
+.filter-group button.active {
+  background: #4caf50;
+  color: white;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Status colors */
+.pending {
+  color: orange;
+}
+
+.completed {
+  color: green;
+  text-decoration: line-through;
+}
+
+/* Buttons */
+.complete-btn {
+  background: #2196f3;
+  color: white;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+}
